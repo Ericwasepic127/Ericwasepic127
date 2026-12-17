@@ -10,7 +10,7 @@
 
 ![My GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=ericwasepic127&theme=radical)
 
-***Hello for anyone reading this! My name is Erkhembayar Batjargal (Батжаргалын Эрхэмбаяр) and I'm 12 years old (13 in December)! I'm Mongolian.*** 
+***Hello for anyone reading this! My name is Erkhembayar Batjargal (Батжаргалын Эрхэмбаяр) and I'm 13 years old! I'm Mongolian.*** 
 
 *From **[@sezanzeb](https://github.com/sezanzeb)***
 > [!TIP]
