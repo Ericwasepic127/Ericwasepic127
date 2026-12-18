@@ -22,9 +22,10 @@ Thanks for visiting!
 
 ## My favourite creations:
 
+- [TermiAI](https://github.com/Ericwasepic127/termiai) **Terminal, but with assistant interface (AI)! Helps anyone for scared from Terminal, made by Flet.** ![GitHub last commit](https://img.shields.io/github/last-commit/Ericwasepic127/termiai) ![GitHub stars](https://img.shields.io/github/stars/ericwasepic127/termiai)
 - [log-the-app](https://github.com/Ericwasepic127/log-the-app) **A logging utility for Python** ![GitHub last commit](https://img.shields.io/github/last-commit/Ericwasepic127/log-the-app) ![GitHub stars](https://img.shields.io/github/stars/ericwasepic127/log-the-app)
 - [simple-server](https://github.com/Ericwasepic127/simple-server) **A super simple server application has GUI** ![GitHub last commit](https://img.shields.io/github/last-commit/Ericwasepic127/simple-server) ![GitHub stars](https://img.shields.io/github/stars/ericwasepic127/simple-server)
-- [py3repl](https://ericwasepic127.github.io/hello.html) & [py3ide](https://ericwasepic127.github.io/ide.html) **Python In Browser!** ![GitHub last commit](https://img.shields.io/github/last-commit/Ericwasepic127/ericwasepic127.github.io) ![GitHub stars](https://img.shields.io/github/stars/ericwasepic127/ericwasepic127.github.io)
+- [py3repl](https://ericwasepic127.github.io/hello.html) & [py3ide](https://ericwasepic127.github.io/ide.html) **Python In Browser!** ![GitHub last commit](https://img.shields.io/github/last-commit/Ericwasepic127/supy3) ![GitHub stars](https://img.shields.io/github/stars/ericwasepic127/supy)
 - [m2w](./m2w.py) **PyScript Simple Main to Worker and Worker to Main connection API - Look below for more information**
 
 ## Don't miss MongolOS! @MongolOS1162 [MongolOS Official Site](https://mongolos1162.github.io/)
